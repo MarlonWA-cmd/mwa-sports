@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MWA Sports</title>
+  <style>
+    /* ====== Estilos base ====== */
+    :root{
+      --azul:#000080;
+      --azul-escuro:#000066;
+      --azul-menu:#001199;
+      --azul-card:#002266;
+      --azul-sec:#001144;
+      --rosa:#ff66cc;
+      --amarelo:#ffcc00;
+      --rosa-claro:#ffccff;
+    }
+
+    *{box-sizing:border-box}
+    body {
+      background-color: var(--azul);
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+    }
+
+    /* ====== Cabeçalho ====== */
+    .topo {
+      background-color: var(--azul);
+      padding: 10px;
+    }
+    .cabecalho {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px;
+    }
+    .logo { width: 100px; }
+    .texto-topo h1 { margin: 0; font-size: 28px; }
+    .texto-topo p  { margin: 4px 0 0; font-size: 16px; }
+
+    /* ====== Menu ====== */
+    .menu {
+      text-align: center;
+      background-color: var(--azul-menu);
+      padding: 10px;
+    }
+    .menu a img {
+      width: 120px;
+      margin: 5px;
+      vertical-align: middle;
+    }
+
+    /* ====== Conteúdo ====== */
+    main{
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 10px 30px;
+    }
+    section {
+      padding: 30px;
+      background-color: var(--azul-sec);
+      margin: 10px;
+      border-radius: 10px;
+    }
+    section h2 {
+      color: var(--amarelo);
+      margin: 0 0 20px 0;
+    }
+    article {
+      background-color: var(--azul-card);
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    article h3 { color: var(--rosa); margin-top: 0; }
+    article img {
+      width: 300px;
+      max-width: 100%;
+      border-radius: 6px;
+      margin: 0 auto 10px auto;
+      display: block;
+    }
+
+    /* ====== Voltar ao topo ====== */
+    .voltar-topo-container { text-align: center; margin: 20px 0; }
+    .voltar-topo {
+      display: inline-block;
+      background-color: var(--amarelo);
+      color: var(--azul);
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color .2s, transform .2s;
+    }
+    .voltar-topo:hover { background-color: #e6b800; transform: translateY(-2px); }
+
+    /* ====== Links gerais ====== */
+    a { color: var(--rosa-claro); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ====== Rodapé ====== */
+    footer {
+      text-align: center;
+      background-color: var(--azul-escuro);
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+    footer address{
+      font-style: normal;
+      opacity: .9;
+      margin-bottom: 8px;
+    }
+
+    /* ====== Acessibilidade em foco ====== */
+    a:focus, button:focus{
+      outline: 2px solid var(--amarelo);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header id="topo">
+    <div class="topo">
+      <div class="cabecalho">
+        <img src="logotipo-mwa.png" alt="Logo MWA Sports" class="logo">
+        <div class="texto-topo">
+          <h1>MWA Sports</h1>
+          <p>Esporte todo dia</p>
+        </div>
+      </div>
+    </div>
+
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="#inicio"   aria-label="Ir para Início"><img src="inicio-header.png"   alt="Início"></a>
+      <a href="#basquete" aria-label="Ir para Basquete"><img src="basquete-header.png" alt="Basquete"></a>
+      <a href="#futebol"  aria-label="Ir para Futebol"><img src="futebol-header.png"  alt="Futebol"></a>
+      <a href="#corrida"  aria-label="Ir para Corrida"><img src="corrida-header.png"  alt="Corrida"></a>
+      <a href="#servicos" aria-label="Ir para Serviços"><img src="servicos-header.png" alt="Serviços"></a>
+      <a href="#contato"  aria-label="Ir para Contato"><img src="contato-header.png"  alt="Contato"></a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo -->
+  <main>
+
+    <!-- Seção Início -->
+    <section id="inicio">
+      <h2>Destaques da semana</h2>
+
+      <article>
+        <h3>Garrafa Térmica 750ml</h3>
+        <img src="garrafa-termica-750ml.png" alt="Garrafa térmica para esporte" loading="lazy">
+        <p>Hidratação com isolamento térmico. <strong>R$ 79,90</strong></p>
+      </article>
+
+      <article>
+        <h3>Meias de Compressão</h3>
+        <img src="meias-de-compressao.png" alt="Par de meias de compressão" loading="lazy">
+        <p>Compressão e conforto em treinos longos. <strong>R$ 59,90</strong></p>
+      </article>
+    </section>
+
+    <!-- Seção Basquete -->
+    <section id="basquete">
+      <h2>🏀 Basquete</h2>
+
+      <article>
+        <h3>Bola Oficial Indoor</h3>
+        <img src="bola-oficial-indoor.png" alt="Bola de basquete" loading="lazy">
+        <p>Grip otimizado para jogos em ginásio. <strong>R$ 159,90</strong></p>
+      </article>
+
+      <article>
+        <h3>Munhequeira Pro</h3>
+        <img src="munhequeira-pro.png" alt="Munhequeira esportiva" loading="lazy">
+        <p>Estabilidade e proteção para arremessos. <strong>R$ 39,90</strong></p>
+      </article>
+    </section>
+
+    <!-- Seção Futebol -->
+    <section id="futebol">
+      <h2>⚽ Futebol</h2>
+
+      <article>
+        <h3>Chuteira Society</h3>
+        <img src="chuteira-society.png" alt="Chuteira society" loading="lazy">
+        <p>Trabalho em gramado sintético. <strong>R$ 249,90</strong></p>
+      </article>
+
+      <article>
+        <h3>Bola Campo</h3>
+        <img src="bola-campo.png" alt="Bola de futebol" loading="lazy">
+        <p>Costura reforçada e boa retenção de ar. <strong>R$ 139,90</strong></p>
+      </article>
+    </section>
+
+    <!-- Seção Corrida -->
+    <section id="corrida">
+      <h2>🏃 Corrida</h2>
+
+      <article>
+        <h3>Tênis Running MWA 5</h3>
+        <img src="tenis-running-mwa-5.png" alt="Tênis de corrida" loading="lazy">
+        <p>Amortecimento responsivo para 5–10 km. <strong>R$ 399,90</strong></p>
+      </article>
+
+      <article>
+        <h3>Cinto Porta-Número</h3>
+        <img src="cinto-porta-numero.png" alt="Cinto porta número" loading="lazy">
+        <p>Leve e ajustável para provas de rua. <strong>R$ 34,90</strong></p>
+      </article>
+    </section>
+
+    <!-- Botão voltar ao topo -->
+    <div class="voltar-topo-container">
+      <a href="#topo" class="voltar-topo">⬆️ Voltar ao Início</a>
+    </div>
+
+    <!-- Seção Serviços -->
+    <section id="servicos">
+      <h2>🛠️ Serviços</h2>
+      <ul>
+        <li><strong>Entrega rápida:</strong> capitais em até 48h.</li>
+        <li><strong>Trocas fáceis:</strong> até 30 dias após recebimento.</li>
+        <li><strong>Montagem de equipamentos:</strong> sob agendamento.</li>
+      </ul>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+      <h2>📞 Contato</h2>
+      <p>Fale conosco: <a href="mailto:contato@mwasports.com">contato@mwasports.com</a></p>
+      <p>Redes sociais: Instagram, Twitter, Facebook.</p>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <address>MWA Sports • Porto Alegre/RS • (51) 99999-0000 • <a href="mailto:contato@mwasports.com">contato@mwasports.com</a></address>
+    <nav aria-label="Links institucionais">
+      <a href="#topo">Voltar ao topo</a> •
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> •
+      <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>
+    </nav>
+    <p>&copy; 2025 MWA Sports. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
